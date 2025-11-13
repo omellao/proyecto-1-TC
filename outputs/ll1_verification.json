@@ -1,0 +1,5 @@
+{
+  "is_ll1": true,
+  "conflicts": [],
+  "message": "La gramática es LL(1)"
+}

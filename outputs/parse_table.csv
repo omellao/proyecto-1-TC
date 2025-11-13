@@ -1,0 +1,4 @@
+Nonterminal,$,%,(,),*,+,-,/,1,1.5,10,10.5,100,15,15.0,17,2,2.0,2.5,20,3,3.2,4,5,50,7,8,8.0,;,=,a,b,c,complejo1,complejo2,complejo3,d,division,double,e,expr1,expr2,expr3,f,f1,f2,f3,float,int,largo,largo2,mixto1,mixto2,mixto3,modulo,multiplicacion,resta,suma
+stmt,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,a = a + 1 ;,b = b * 2 ;,c = c - 5 ;,,,,,,double f2 = ( 15.0 / 2.0 ) + 1.5 ;,,,,,,,,,float f3 = 8.0 f * 2.5 f ;,int largo2 = ( ( a * 2 ) + ( b / 3 ) ) - ( ( c + 1 ) * ( d - 2 ) ) ;,,,,,,,,,
+S,stmt_list,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,stmt_list,stmt_list,stmt_list,,,,,,stmt_list,,,,,,,,,stmt_list,stmt_list,,,,,,,,,
+stmt_list,ε,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,a = a + 1 ; stmt_list,b = b * 2 ; stmt_list,c = c - 5 ; stmt_list,,,,,,double f2 = ( 15.0 / 2.0 ) + 1.5 ; stmt_list,,,,,,,,,float f3 = 8.0 f * 2.5 f ; stmt_list,int largo2 = ( ( a * 2 ) + ( b / 3 ) ) - ( ( c + 1 ) * ( d - 2 ) ) ; stmt_list,,,,,,,,,

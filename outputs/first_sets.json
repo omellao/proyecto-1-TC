@@ -1,0 +1,27 @@
+{
+  "stmt": [
+    "a",
+    "b",
+    "c",
+    "double",
+    "float",
+    "int"
+  ],
+  "S": [
+    "a",
+    "b",
+    "c",
+    "double",
+    "float",
+    "int"
+  ],
+  "stmt_list": [
+    "a",
+    "b",
+    "c",
+    "double",
+    "float",
+    "int",
+    "ε"
+  ]
+}

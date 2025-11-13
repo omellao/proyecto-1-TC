@@ -1,0 +1,342 @@
+{
+  "descripcion": "AFD generado desde tabla de parsing LL(1)",
+  "tipo": "Autómata Finito Determinista (Simplificado)",
+  "estados": [
+    {
+      "nombre": "stmt",
+      "tipo": "no_terminal",
+      "producciones": [
+        "int suma = 10 + 20 ;",
+        "int resta = 50 - 15 ;",
+        "int multiplicacion = 4 * 8 ;",
+        "int division = 100 / 5 ;",
+        "int modulo = 17 % 3 ;",
+        "int expr1 = ( 5 + 3 ) * 2 ;",
+        "int expr2 = 10 * ( 3 + 7 ) ;",
+        "int expr3 = ( 20 - 5 ) / ( 2 + 1 ) ;",
+        "int complejo1 = ( ( 10 + 5 ) * 2 ) - 3 ;",
+        "int complejo2 = ( 15 / ( 3 + 2 ) ) + 1 ;",
+        "int complejo3 = ( ( 8 + 2 ) * ( 5 - 1 ) ) / 2 ;",
+        "int mixto1 = 5 + 3 * 2 ;",
+        "int mixto2 = 10 - 4 / 2 ;",
+        "int mixto3 = 8 * 2 + 3 - 1 ;",
+        "int c = a + b * 2 ;",
+        "int d = ( a + b ) / 2 ;",
+        "int e = a * b - c ;",
+        "double f1 = 10.5 + 3.2 ;",
+        "double f2 = ( 15.0 / 2.0 ) + 1.5 ;",
+        "float f3 = 8.0 f * 2.5 f ;",
+        "a = a + 1 ;",
+        "b = b * 2 ;",
+        "c = c - 5 ;",
+        "int largo = ( a + b ) * ( c - d ) + e / 2 ;",
+        "int largo2 = ( ( a * 2 ) + ( b / 3 ) ) - ( ( c + 1 ) * ( d - 2 ) ) ;"
+      ]
+    },
+    {
+      "nombre": "S",
+      "tipo": "no_terminal",
+      "producciones": [
+        "stmt_list"
+      ]
+    },
+    {
+      "nombre": "stmt_list",
+      "tipo": "no_terminal",
+      "producciones": [
+        "int suma = 10 + 20 ; stmt_list",
+        "int resta = 50 - 15 ; stmt_list",
+        "int multiplicacion = 4 * 8 ; stmt_list",
+        "int division = 100 / 5 ; stmt_list",
+        "int modulo = 17 % 3 ; stmt_list",
+        "int expr1 = ( 5 + 3 ) * 2 ; stmt_list",
+        "int expr2 = 10 * ( 3 + 7 ) ; stmt_list",
+        "int expr3 = ( 20 - 5 ) / ( 2 + 1 ) ; stmt_list",
+        "int complejo1 = ( ( 10 + 5 ) * 2 ) - 3 ; stmt_list",
+        "int complejo2 = ( 15 / ( 3 + 2 ) ) + 1 ; stmt_list",
+        "int complejo3 = ( ( 8 + 2 ) * ( 5 - 1 ) ) / 2 ; stmt_list",
+        "int mixto1 = 5 + 3 * 2 ; stmt_list",
+        "int mixto2 = 10 - 4 / 2 ; stmt_list",
+        "int mixto3 = 8 * 2 + 3 - 1 ; stmt_list",
+        "int c = a + b * 2 ; stmt_list",
+        "int d = ( a + b ) / 2 ; stmt_list",
+        "int e = a * b - c ; stmt_list",
+        "double f1 = 10.5 + 3.2 ; stmt_list",
+        "double f2 = ( 15.0 / 2.0 ) + 1.5 ; stmt_list",
+        "float f3 = 8.0 f * 2.5 f ; stmt_list",
+        "a = a + 1 ; stmt_list",
+        "b = b * 2 ; stmt_list",
+        "c = c - 5 ; stmt_list",
+        "int largo = ( a + b ) * ( c - d ) + e / 2 ; stmt_list",
+        "int largo2 = ( ( a * 2 ) + ( b / 3 ) ) - ( ( c + 1 ) * ( d - 2 ) ) ; stmt_list",
+        "ε"
+      ]
+    },
+    {
+      "nombre": "ACCEPT",
+      "tipo": "final",
+      "descripcion": "Estado de aceptación"
+    }
+  ],
+  "transiciones": [
+    {
+      "desde": "stmt",
+      "simbolo_entrada": "int",
+      "produccion": "int largo2 = ( ( a * 2 ) + ( b / 3 ) ) - ( ( c + 1 ) * ( d - 2 ) ) ;",
+      "accion": "Aplicar stmt → int largo2 = ( ( a * 2 ) + ( b / 3 ) ) - ( ( c + 1 ) * ( d - 2 ) ) ;"
+    },
+    {
+      "desde": "stmt",
+      "simbolo_entrada": "double",
+      "produccion": "double f2 = ( 15.0 / 2.0 ) + 1.5 ;",
+      "accion": "Aplicar stmt → double f2 = ( 15.0 / 2.0 ) + 1.5 ;"
+    },
+    {
+      "desde": "stmt",
+      "simbolo_entrada": "float",
+      "produccion": "float f3 = 8.0 f * 2.5 f ;",
+      "accion": "Aplicar stmt → float f3 = 8.0 f * 2.5 f ;"
+    },
+    {
+      "desde": "stmt",
+      "simbolo_entrada": "a",
+      "produccion": "a = a + 1 ;",
+      "accion": "Aplicar stmt → a = a + 1 ;"
+    },
+    {
+      "desde": "stmt",
+      "simbolo_entrada": "b",
+      "produccion": "b = b * 2 ;",
+      "accion": "Aplicar stmt → b = b * 2 ;"
+    },
+    {
+      "desde": "stmt",
+      "simbolo_entrada": "c",
+      "produccion": "c = c - 5 ;",
+      "accion": "Aplicar stmt → c = c - 5 ;"
+    },
+    {
+      "desde": "S",
+      "simbolo_entrada": "a",
+      "produccion": "stmt_list",
+      "accion": "Aplicar S → stmt_list"
+    },
+    {
+      "desde": "S",
+      "simbolo_entrada": "double",
+      "produccion": "stmt_list",
+      "accion": "Aplicar S → stmt_list"
+    },
+    {
+      "desde": "S",
+      "simbolo_entrada": "float",
+      "produccion": "stmt_list",
+      "accion": "Aplicar S → stmt_list"
+    },
+    {
+      "desde": "S",
+      "simbolo_entrada": "b",
+      "produccion": "stmt_list",
+      "accion": "Aplicar S → stmt_list"
+    },
+    {
+      "desde": "S",
+      "simbolo_entrada": "c",
+      "produccion": "stmt_list",
+      "accion": "Aplicar S → stmt_list"
+    },
+    {
+      "desde": "S",
+      "simbolo_entrada": "int",
+      "produccion": "stmt_list",
+      "accion": "Aplicar S → stmt_list"
+    },
+    {
+      "desde": "S",
+      "simbolo_entrada": "$",
+      "produccion": "stmt_list",
+      "accion": "Aplicar S → stmt_list"
+    },
+    {
+      "desde": "stmt_list",
+      "simbolo_entrada": "int",
+      "produccion": "int largo2 = ( ( a * 2 ) + ( b / 3 ) ) - ( ( c + 1 ) * ( d - 2 ) ) ; stmt_list",
+      "accion": "Aplicar stmt_list → int largo2 = ( ( a * 2 ) + ( b / 3 ) ) - ( ( c + 1 ) * ( d - 2 ) ) ; stmt_list"
+    },
+    {
+      "desde": "stmt_list",
+      "simbolo_entrada": "double",
+      "produccion": "double f2 = ( 15.0 / 2.0 ) + 1.5 ; stmt_list",
+      "accion": "Aplicar stmt_list → double f2 = ( 15.0 / 2.0 ) + 1.5 ; stmt_list"
+    },
+    {
+      "desde": "stmt_list",
+      "simbolo_entrada": "float",
+      "produccion": "float f3 = 8.0 f * 2.5 f ; stmt_list",
+      "accion": "Aplicar stmt_list → float f3 = 8.0 f * 2.5 f ; stmt_list"
+    },
+    {
+      "desde": "stmt_list",
+      "simbolo_entrada": "a",
+      "produccion": "a = a + 1 ; stmt_list",
+      "accion": "Aplicar stmt_list → a = a + 1 ; stmt_list"
+    },
+    {
+      "desde": "stmt_list",
+      "simbolo_entrada": "b",
+      "produccion": "b = b * 2 ; stmt_list",
+      "accion": "Aplicar stmt_list → b = b * 2 ; stmt_list"
+    },
+    {
+      "desde": "stmt_list",
+      "simbolo_entrada": "c",
+      "produccion": "c = c - 5 ; stmt_list",
+      "accion": "Aplicar stmt_list → c = c - 5 ; stmt_list"
+    },
+    {
+      "desde": "stmt_list",
+      "simbolo_entrada": "$",
+      "produccion": "ε",
+      "accion": "Aplicar stmt_list → ε"
+    }
+  ],
+  "estado_inicial": "S",
+  "estados_finales": [
+    "ACCEPT"
+  ],
+  "alfabeto_entrada": [
+    "%",
+    "(",
+    ")",
+    "*",
+    "+",
+    "-",
+    "/",
+    "1",
+    "1.5",
+    "10",
+    "10.5",
+    "100",
+    "15",
+    "15.0",
+    "17",
+    "2",
+    "2.0",
+    "2.5",
+    "20",
+    "3",
+    "3.2",
+    "4",
+    "5",
+    "50",
+    "7",
+    "8",
+    "8.0",
+    ";",
+    "=",
+    "a",
+    "b",
+    "c",
+    "complejo1",
+    "complejo2",
+    "complejo3",
+    "d",
+    "division",
+    "double",
+    "e",
+    "expr1",
+    "expr2",
+    "expr3",
+    "f",
+    "f1",
+    "f2",
+    "f3",
+    "float",
+    "int",
+    "largo",
+    "largo2",
+    "mixto1",
+    "mixto2",
+    "mixto3",
+    "modulo",
+    "multiplicacion",
+    "resta",
+    "suma"
+  ],
+  "simbolos_pila": [
+    "stmt",
+    "S",
+    "stmt_list",
+    "%",
+    "(",
+    ")",
+    "*",
+    "+",
+    "-",
+    "/",
+    "1",
+    "1.5",
+    "10",
+    "10.5",
+    "100",
+    "15",
+    "15.0",
+    "17",
+    "2",
+    "2.0",
+    "2.5",
+    "20",
+    "3",
+    "3.2",
+    "4",
+    "5",
+    "50",
+    "7",
+    "8",
+    "8.0",
+    ";",
+    "=",
+    "a",
+    "b",
+    "c",
+    "complejo1",
+    "complejo2",
+    "complejo3",
+    "d",
+    "division",
+    "double",
+    "e",
+    "expr1",
+    "expr2",
+    "expr3",
+    "f",
+    "f1",
+    "f2",
+    "f3",
+    "float",
+    "int",
+    "largo",
+    "largo2",
+    "mixto1",
+    "mixto2",
+    "mixto3",
+    "modulo",
+    "multiplicacion",
+    "resta",
+    "suma",
+    "$",
+    "ε"
+  ],
+  "informacion": {
+    "total_estados": 4,
+    "total_transiciones": 20,
+    "es_determinista": true,
+    "descripcion_funcionamiento": [
+      "1. Comienza en el estado inicial (S)",
+      "2. Lee el símbolo de entrada",
+      "3. Consulta la tabla de parsing M[A,a]",
+      "4. Aplica la producción correspondiente",
+      "5. Continúa hasta aceptar o rechazar"
+    ]
+  }
+}

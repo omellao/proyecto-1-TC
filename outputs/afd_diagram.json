@@ -1,0 +1,178 @@
+{
+  "nodos": [
+    {
+      "id": "stmt",
+      "etiqueta": "stmt",
+      "tipo": "no_terminal",
+      "first": [
+        "a",
+        "b",
+        "c",
+        "double",
+        "float",
+        "int"
+      ],
+      "follow": []
+    },
+    {
+      "id": "S",
+      "etiqueta": "S",
+      "tipo": "no_terminal",
+      "first": [
+        "a",
+        "b",
+        "c",
+        "double",
+        "float",
+        "int"
+      ],
+      "follow": [
+        "$"
+      ]
+    },
+    {
+      "id": "stmt_list",
+      "etiqueta": "stmt_list",
+      "tipo": "no_terminal",
+      "first": [
+        "a",
+        "b",
+        "c",
+        "double",
+        "float",
+        "int",
+        "ε"
+      ],
+      "follow": [
+        "$"
+      ]
+    },
+    {
+      "id": "ACCEPT",
+      "etiqueta": "ACCEPT",
+      "tipo": "final"
+    }
+  ],
+  "aristas": [
+    {
+      "origen": "stmt",
+      "destino": "int",
+      "etiqueta": "int / int largo2 = ( ( a * 2 ) + ( b / 3 ) ) - ( ( c + 1 ) * ( d - 2 ) ) ;",
+      "simbolo": "int"
+    },
+    {
+      "origen": "stmt",
+      "destino": "double",
+      "etiqueta": "double / double f2 = ( 15.0 / 2.0 ) + 1.5 ;",
+      "simbolo": "double"
+    },
+    {
+      "origen": "stmt",
+      "destino": "float",
+      "etiqueta": "float / float f3 = 8.0 f * 2.5 f ;",
+      "simbolo": "float"
+    },
+    {
+      "origen": "stmt",
+      "destino": "a",
+      "etiqueta": "a / a = a + 1 ;",
+      "simbolo": "a"
+    },
+    {
+      "origen": "stmt",
+      "destino": "b",
+      "etiqueta": "b / b = b * 2 ;",
+      "simbolo": "b"
+    },
+    {
+      "origen": "stmt",
+      "destino": "c",
+      "etiqueta": "c / c = c - 5 ;",
+      "simbolo": "c"
+    },
+    {
+      "origen": "S",
+      "destino": "stmt_list",
+      "etiqueta": "a / stmt_list",
+      "simbolo": "a"
+    },
+    {
+      "origen": "S",
+      "destino": "stmt_list",
+      "etiqueta": "double / stmt_list",
+      "simbolo": "double"
+    },
+    {
+      "origen": "S",
+      "destino": "stmt_list",
+      "etiqueta": "float / stmt_list",
+      "simbolo": "float"
+    },
+    {
+      "origen": "S",
+      "destino": "stmt_list",
+      "etiqueta": "b / stmt_list",
+      "simbolo": "b"
+    },
+    {
+      "origen": "S",
+      "destino": "stmt_list",
+      "etiqueta": "c / stmt_list",
+      "simbolo": "c"
+    },
+    {
+      "origen": "S",
+      "destino": "stmt_list",
+      "etiqueta": "int / stmt_list",
+      "simbolo": "int"
+    },
+    {
+      "origen": "S",
+      "destino": "stmt_list",
+      "etiqueta": "$ / stmt_list",
+      "simbolo": "$"
+    },
+    {
+      "origen": "stmt_list",
+      "destino": "int",
+      "etiqueta": "int / int largo2 = ( ( a * 2 ) + ( b / 3 ) ) - ( ( c + 1 ) * ( d - 2 ) ) ; stmt_list",
+      "simbolo": "int"
+    },
+    {
+      "origen": "stmt_list",
+      "destino": "double",
+      "etiqueta": "double / double f2 = ( 15.0 / 2.0 ) + 1.5 ; stmt_list",
+      "simbolo": "double"
+    },
+    {
+      "origen": "stmt_list",
+      "destino": "float",
+      "etiqueta": "float / float f3 = 8.0 f * 2.5 f ; stmt_list",
+      "simbolo": "float"
+    },
+    {
+      "origen": "stmt_list",
+      "destino": "a",
+      "etiqueta": "a / a = a + 1 ; stmt_list",
+      "simbolo": "a"
+    },
+    {
+      "origen": "stmt_list",
+      "destino": "b",
+      "etiqueta": "b / b = b * 2 ; stmt_list",
+      "simbolo": "b"
+    },
+    {
+      "origen": "stmt_list",
+      "destino": "c",
+      "etiqueta": "c / c = c - 5 ; stmt_list",
+      "simbolo": "c"
+    },
+    {
+      "origen": "stmt_list",
+      "destino": "ACCEPT",
+      "etiqueta": "$ / ε",
+      "simbolo": "$"
+    }
+  ]
+}
