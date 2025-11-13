@@ -1,0 +1,19 @@
+# Proyecto INFO1148 - Analizador Sintáctico LL(1)
+# Dependencias necesarias
+
+# Para la interfaz gráfica (Tkinter viene con Python por defecto)
+# No necesita instalación adicional en la mayoría de sistemas
+
+# Si no tienes tkinter, en Ubuntu/Debian:
+# sudo apt-get install python3-tk
+
+# Para generar diagramas del AFD
+graphviz>=0.20
+
+# Bibliotecas estándar (incluidas con Python)
+# - csv
+# - json
+# - re
+# - os
+# - typing
+# - copy
